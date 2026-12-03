@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Four in Bloom — Flower Connect 4
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <h1>
+   Four in Bloom
+  </h1>
+  <p>
+   A little garden of connections.
+  </p>
+  <div aria-live="polite" class="status" id="status">
+  </div>
+  <main class="layout">
+   <section class="side" id="p1">
+    <h2>
+     Player 1
+    </h2>
+   </section>
+   <div aria-label="Connect four board" class="board" id="board">
+   </div>
+   <section class="side" id="p2">
+    <h2>
+     Player 2
+    </h2>
+   </section>
+  </main>
+  <button class="reset" id="reset">
+   Play again ↻
+  </button>
+  <p class="hint">
+   Choose a flower, then click any column to plant it. Both players share all four flower types. Complete a line of four different flowers horizontally, vertically, or diagonally to win. Any order counts.
+  </p>
+  <script src="game.js">
+  </script>
+ </body>
+</html>
